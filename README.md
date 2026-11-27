@@ -2,4 +2,4 @@
 
 ꒰꒰　　੭　　fickin　ﾉ　ASD　ﾉ　anxiety　ﾉ　profesonial suspected, not self diagnosis
 
-(՞_　_՞ )　‿　 ᩼　hannibal , outlast , postal 　𓈒
+(՞_　_՞ )　‿　 ᩼　i wuv mah best friend Dan, outlast, hannibal, derpy hooves and sweets :3　𓈒
